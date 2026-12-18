@@ -1,0 +1,25 @@
+# Deep AI Literacy
+
+> Deep AI Literacy (@deepai) is a community on Kith Rabbit for understanding AI, not just using it: how it learns, what is under the hood, and what it changes. "Most of AI is below the surface." Anyone can use AI; fewer understand it, and the members go deeper together.
+
+AI literacy, as the community puts it, is not knowing which button to press. It is knowing what happens after you press it. The conversation goes down in four depths:
+
+- 0 m, the surface: chatbots, prompts, and the demo everyone shares.
+- 10 m, how it learns: training data, next-word prediction, and why it sounds sure when it is wrong.
+- 100 m, under the hood: tokens, embeddings, attention, context windows.
+- 1,000 m, what it changes: work, learning, trust, and who gets to decide.
+
+How we talk: stay on topic; share with kindness and respect; seek deeper understanding.
+
+The community's manifesto, "Slow down. Look deeper.", from the notes and posts of Haihao Liu 刘海昊: literacy before adoption, evidence before enthusiasm in education, the whole cost counted, the power behind AI questioned, no race to build a mind, and a slowdown in adoption driven by fear of missing out, so there is time to understand what we are adopting.
+
+Joining is free on iPhone, Mac, Android and the web, and new members can catch up on the last three months of what members have shared.
+
+## Links
+
+- [Deep AI Literacy](https://deepailiteracy.com/): the community's page
+- [The manifesto: Slow down. Look deeper.](https://deepailiteracy.com/manifesto): the full text, with its reading list
+- [Join Deep AI Literacy](https://app.kithrabbit.com/join/kVmvd63pjagfTVfaA7cb1Q): the invite on Kith Rabbit
+- [The poster (PDF)](https://deepailiteracy.com/deep-ai-literacy-poster-a4.pdf): A4, with a QR code to join
+- [Full text for language models](https://deepailiteracy.com/llms-full.txt): this page and the manifesto as Markdown
+- A community on Kith Rabbit: https://kithrabbit.com

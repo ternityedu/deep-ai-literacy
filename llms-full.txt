@@ -1,0 +1,146 @@
+# Deep AI Literacy
+
+> Deep AI Literacy (@deepai) is a community on Kith Rabbit for understanding AI, not just using it. This file is the text of https://deepailiteracy.com and https://deepailiteracy.com/manifesto as Markdown.
+
+## Most of AI is below the surface.
+
+Source: https://deepailiteracy.com/
+
+Anyone can use AI. Fewer understand it. We go deeper together: how it learns, what is under the hood, and what it changes.
+
+### Dive with us
+
+AI literacy is not knowing which button to press. It is knowing what happens after you press it.
+
+- 0 m — The surface: chatbots, prompts, and the demo everyone shares.
+- 10 m — How it learns: training data, next-word prediction, and why it sounds sure when it is wrong.
+- 100 m — Under the hood: tokens, embeddings, attention, context windows.
+- 1,000 m — What it changes: work, learning, trust, and who gets to decide.
+
+### How we talk
+
+1. Stay on topic.
+2. Share with kindness and respect.
+3. Seek deeper understanding.
+
+### Our manifesto: Slow down. Look deeper.
+
+Literacy before adoption, and evidence before enthusiasm in our schools. The whole cost counted, and the power behind AI questioned. No race to build a mind — and a slowdown in adoption driven by fear of missing out, so there is time to understand what we are adopting. The full text follows below.
+
+### Come deeper.
+
+Join on Kith Rabbit, free on iPhone, Mac, Android and the web, and catch up on the last three months of what members have shared: [Join Deep AI Literacy](https://app.kithrabbit.com/join/kVmvd63pjagfTVfaA7cb1Q).
+
+### The poster
+
+For the library board, the classroom door, the office kitchen. A4, with a QR code that brings people straight in: [Download the poster (PDF)](https://deepailiteracy.com/deep-ai-literacy-poster-a4.pdf).
+
+## The manifesto: Slow down. Look deeper.
+
+Source: https://deepailiteracy.com/manifesto
+
+AI is arriving in classrooms, offices and ministries faster than anyone can understand it. We are not against AI. We are against adopting what we do not understand — and against the fear of missing out that makes understanding feel like a delay.
+
+From the notes and posts of Haihao Liu 刘海昊, for the community.
+
+### Literacy comes before adoption.
+
+Everyone who uses AI should be able to judge it: students and teachers, principals and district leaders, civil servants and ministers, workers and the people who manage them. Not to become engineers — to become critical consumers, who can tell what a system is, what it is good for, and where it will fail them.
+
+That starts with a [technical picture of what AI actually is](https://lnkd.in/p/gnWqvV2U). It is more than large language models: neurosymbolic systems and knowledge systems are AI too. And some of the field's own founders doubt today's models are the road anywhere — Rich Sutton, a father of reinforcement learning, calls LLMs a dead end, and Yann LeCun has argued for years for something other than scale.
+
+### To the people who decide: slow down.
+
+To executives, and to principals and district leaders: stop forcing AI on workers, teachers and students because someone else announced something. Fear of missing out is not a strategy, and the bill for a rushed deployment comes later and bigger — a return that never arrives, and mistakes that cost more to undo than they would have cost to avoid.
+
+- An [MIT study](https://jacobin.com/2025/09/meta-zuckerberg-openai-altman-ai-bubble) found most companies' generative-AI pilots returned nothing measurable.
+- Klarna went back to [hiring people for customer service](https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396) after replacing them; Duolingo's "AI-first" memo met a [backlash and two clarifications](https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees).
+- The US Census Bureau's own survey shows [enterprise adoption turning down](https://www.linkedin.com/posts/stephenbklein_in-a-stunning-about-face-enterprise-adoption-activity-7381392442450915328-8POj) — what Stephen Klein calls [the beginning of the end](https://www.linkedin.com/posts/stephenbklein_it-is-the-beginning-of-the-end-for-generative-activity-7374147014684520448-SY61) for generative AI's easy story.
+
+### In education, evidence before enthusiasm.
+
+There is little evidence that AI in the classroom helps by itself. What it does by default is invite [cognitive surrender](https://www.nytimes.com/2026/09/15/us/universities-ai-warnings-enthusiasm.html?unlocked_article_code=1.DlE.SHlc.qGJfoBazXudN&smid=nytcore-ios-share): the answer arrives, and the thinking that would have built the knowledge does not happen. Benefits — real augmentation — come only from very intentional learning design.
+
+- [Faster Completion, Less Learning](https://arxiv.org/pdf/2605.21629): generative AI reduced study time on math problems — and the knowledge they build (2026).
+- [AI Assistance Reduces Persistence and Hurts Independent Performance](https://arxiv.org/abs/2604.04721) (2026).
+- [Experimental Evidence on the Learning Impact of Generative AI](https://arxiv.org/abs/2607.08849) (2026).
+- Even the evidence base is shaky: [Presumed Effective](https://www.linkedin.com/posts/justin-reich-6a52a318_presumed-effective-webinar-registration-flyer-ugcPost-7512957057621245954-aVRe) reviews fourteen widely cited meta-analyses of AI in education — one already retracted, the rest argued to be seriously flawed ([preprint](https://osf.io/preprints/edarxiv/n29zd_v3)).
+None of this is black and white. Banning AI may make sense in some settings — and bans can deepen inequity too ([more on bans, and on AI as a shock to a slow-changing field](https://www.linkedin.com/posts/haihaoliu_ive-written-something-thats-been-building-activity-7412137338165923840-1BOq)). What it asks of schools is care, not speed.
+
+### Count the whole cost.
+
+The price of AI is not the subscription. It is the energy and the water behind every answer; what it does to work, to trust, and to the way we learn and think; what it does to institutions and to the economy around them. A decision that counts only the savings has not been made yet.
+
+### Ask who holds the power.
+
+[Critical AI literacies](https://www.linkedin.com/posts/irisvanrooij_criticalabraiabrliteracy-activity-7402843502851608576-C4vc) refuse the frames the technology industry hands us. They centre human cognition, and ask for conceptual clarity, critical thinking, decoloniality, respect for expertise, and slow science. AI must not be the thing that drives change in education or research — even change that looks good; shared values and goals must. And they ask how the people in our institutions can stop AI companies from wielding so much power — not least over schools, where education is being bent to [serve the machine](https://www.linkedin.com/posts/ben-williamson-7a501b329_when-education-serves-the-machine-the-technocapitalist-activity-7406032342831714304-w85E).
+
+Talk of AI apocalypse works against that. It [leaves ordinary people feeling powerless](https://www.linkedin.com/posts/will-van-reyk_all-this-talk-of-ai-apocalypse-is-blinding-share-7509490952840024064-tERL), it advertises the industry's power as surely as it warns of it, and it draws attention from what can be fixed now: monopoly, accountability, regulation, and how these products are designed and deployed.
+
+### Stop chasing AGI through language models.
+
+Large language models are unpredictable and hard to control by their nature. Racing to build general intelligence out of them will not work — it will produce more systems that are not general intelligence and are highly risky. That trade of cost against benefit cannot be justified. [Engineering better models](https://www.deeplearning.ai/the-batch/issue-371) is a more honest goal than ever-bigger ones.
+
+### Do not try to build a mind.
+
+True general intelligence would, we believe, require at least consciousness — a discussion of its own. We should not be trying to create it in the foreseeable future, above all on moral grounds, even supposing we knew how. Research into consciousness is valuable for a reason that runs the other way: to know what to avoid building.
+
+### What we mean by slowing down.
+
+What the moment calls for is closer to a pause, and a reset of the industry — above all in Silicon Valley, which is far more obsessed with AGI than China. We are realistic enough to know that is not going to happen.
+
+So we ask for the slowdown that is within reach: in adoption driven by hype and fear of missing out.
+
+In schools, in companies and in governments, that slowdown [buys the time we need](https://lnkd.in/p/gSy_XVax): to write better legislation, regulation and policy, and to do the research that lets us decide well. [Timnit Gebru and Emily Bender](https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/) argue for the same.
+
+### The silver lining of hype.
+
+Our quarrel with hype is what it leads to: thoughtless, unguided, unregulated adoption by people who were never helped to understand the technology. That is not condescension — it is a job for education, and we have not done it well enough. 2023 to 2025 showed plenty of the result.
+
+If today's disillusion slows adoption across the board, we will take it — reluctantly, but gladly. Going deeper is slower. That is the point.
+
+### Go deeper with us.
+
+Deep AI Literacy is a community on Kith Rabbit for understanding AI, not just using it. Bring a question, a case study, or a doubt.
+
+[Join Deep AI Literacy](https://app.kithrabbit.com/join/kVmvd63pjagfTVfaA7cb1Q)
+
+### Reading list
+
+#### Why this course is different
+
+- [Too clever for its own good](https://www.linkedin.com/posts/haihaoliu_too-clever-for-its-own-good-my-take-on-the-activity-7360147356584960001-dVoS) — Haihao Liu 刘海昊, on the philosophy behind the course
+- [On banning AI, and AI as a shock to education](https://www.linkedin.com/posts/haihaoliu_ive-written-something-thats-been-building-activity-7412137338165923840-1BOq) — Haihao Liu 刘海昊
+- [On calls for a slowdown](https://lnkd.in/p/gSy_XVax) — Haihao Liu 刘海昊
+
+#### What AI is, and what it costs to get it wrong
+
+- [Take a seat. This is mind-blowing.](https://lnkd.in/p/gnWqvV2U) — Valerio Capraro
+- [The MIT study, and the AI bubble](https://jacobin.com/2025/09/meta-zuckerberg-openai-altman-ai-bubble) — Jacobin
+- [The Census Bureau report on enterprise adoption](https://www.linkedin.com/posts/stephenbklein_in-a-stunning-about-face-enterprise-adoption-activity-7381392442450915328-8POj) and [the beginning of the end](https://www.linkedin.com/posts/stephenbklein_it-is-the-beginning-of-the-end-for-generative-activity-7374147014684520448-SY61) — Stephen Klein
+
+#### AI in education
+
+- [An M.I.T. report warns A.I. is causing ‘cognitive surrender’](https://www.nytimes.com/2026/09/15/us/universities-ai-warnings-enthusiasm.html?unlocked_article_code=1.DlE.SHlc.qGJfoBazXudN&smid=nytcore-ios-share) — The New York Times
+- [AI chatbots and brain development](https://www.nytimes.com/interactive/2026/09/29/magazine/ai-chatbots-brain-development-study.html?unlocked_article_code=1.GVE.jv9r.i_5cx7itqaRN&smid=nytcore-ios-share) — The New York Times Magazine
+- [Kahneman's fast and slow thinking, and AI](https://www.linkedin.com/posts/the-wharton-school_psychologist-daniel-kahnemans-idea-of-fast-activity-7467998647243239424-rLfr) — The Wharton School
+- [I'm worried about cognitive surrender](https://www.linkedin.com/pulse/im-worried-cognitive-surrender-noa-gafni-qjxze) — Noa Gafni
+- [A critical perspective on HCI research about AI](https://www.linkedin.com/posts/nannainie_a-critical-perspective-on-hci-research-about-ugcPost-7508588479392505856-bjX1) — Nanna Inie
+- [Reflecting on AI in the Himalayan foothills](https://www.linkedin.com/posts/ebender_reflecting-on-ai-in-the-himalayan-foothills-activity-7394058633237618688-QVDB) — Emily M. Bender
+- [On the state of AI in education](https://www.linkedin.com/posts/justin-reich-6a52a318_a-few-weeks-ago-i-described-the-ai-in-ed-share-7510325305677463552-pHPy) and [Presumed Effective](https://www.linkedin.com/posts/justin-reich-6a52a318_presumed-effective-webinar-registration-flyer-ugcPost-7512957057621245954-aVRe) — Justin Reich ([the preprint](https://osf.io/preprints/edarxiv/n29zd_v3))
+- The studies: [Faster Completion, Less Learning](https://arxiv.org/pdf/2605.21629); [AI Assistance Reduces Persistence and Hurts Independent Performance](https://arxiv.org/abs/2604.04721); [Experimental Evidence on the Learning Impact of Generative AI](https://arxiv.org/abs/2607.08849) (all 2026)
+
+#### On power
+
+- [Critical Artificial Intelligence Literacies](https://www.linkedin.com/posts/irisvanrooij_criticalabraiabrliteracy-activity-7402843502851608576-C4vc) — Iris van Rooij and colleagues
+- [When education serves the machine](https://www.linkedin.com/posts/ben-williamson-7a501b329_when-education-serves-the-machine-the-technocapitalist-activity-7406032342831714304-w85E) — Ben Williamson
+- [All this talk of AI apocalypse](https://www.linkedin.com/posts/will-van-reyk_all-this-talk-of-ai-apocalypse-is-blinding-share-7509490952840024064-tERL) — Will van Reyk
+
+#### On slowing down
+
+- [The Batch, issue 371](https://www.deeplearning.ai/the-batch/issue-371) — Andrew Ng
+- [Don't be fooled by the summer's AI hype](https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/) — Timnit Gebru and Emily Bender, MIT Technology Review
+
+---
+
+A community on [Kith Rabbit](https://kithrabbit.com) · @deepai · deepailiteracy.com
