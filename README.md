@@ -18,8 +18,10 @@ for understanding AI, not just using it. "Most of AI is below the surface."
   words, so a copy change on the page or the manifesto is not done until they
   say the same (`llms-full.txt` is both pages as Markdown).
 
-Served by Caddy on the Kith server from `/srv/deepailiteracy-website`. The
-vhost is in kith-rabbit's `deploy/kith-api.caddy`, with www redirecting to the
-bare domain. Ship with `./deploy.sh`.
+Served by GitHub Pages from this repository (`main`, repo root; `.nojekyll`
+skips Jekyll and `CNAME` sets the custom domain), with HTTPS enforced and www
+redirecting to the bare domain. Pushing to `main` deploys; `./deploy.sh` pushes
+and checks the live page.
 
-DNS for `@` and `www`: A `5.223.90.114`, AAAA `2a01:4ff:2f0:2802::1`.
+DNS (Namecheap): A `@` → `185.199.108.153`, `185.199.109.153`,
+`185.199.110.153`, `185.199.111.153`; CNAME `www` → `ternityedu.github.io`.
